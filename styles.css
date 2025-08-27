@@ -1,0 +1,11 @@
+img{
+    height: 500px;
+    border-radius: 50;
+    filter: brightness();
+    text-align: center;
+}
+h1{text-align: left;}
+<p>{text-align: left;
+font-size: larger;}
+<a{text-align: center;
+}
